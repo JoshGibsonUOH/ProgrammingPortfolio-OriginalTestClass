@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "441101Capstone/1.0.0": {
+        "runtime": {
+          "441101Capstone.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "441101Capstone/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,18 @@
+Name = Dodgy Daves Games Warehouse
+Delivery Fee = Copies, -10=15,25=30,50=35,51+=40
+Game = Chess,2,2,20,28.00
+Game = Cluedo,3,6,15,15.00
+Game = Connect Four,2,2,5,8.00
+Game = Battleship,2,2,10,11.00
+Game = Guess Who,2,2,5,9.50
+Game = Catan,3,4,15,28.00
+Game = Risk,2,6,25,20.00
+Game = Codenames,4,8,10,12.50
+Game = Uno,2,8,5,4.99
+Game = Scrabble,2,4,15,30.00
+Game = Dobble,2,8,4,7.99
+Game = Ticket to Ride,2,5,18,24.00
+Game = Monopoly,2,8,20,25.00
+Game = Carcassonne,2,5,12,21.50
+Game = Pandemic,2,4,14,23.00
+Game = Jaipur,2,2,10,13.50

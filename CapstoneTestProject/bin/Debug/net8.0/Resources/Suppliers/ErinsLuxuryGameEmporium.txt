@@ -1,0 +1,27 @@
+Name = Erins Luxury Game Emporium
+Delivery Fee = Value, -200=20,500=30,1000=35,1001+=45
+Game = Azul,2,4,10,22.00
+Game = Patchwork,2,2,15,18.50
+Game = Splendor,2,4,12,20.00
+Game = Sagrada,2,4,10,21.00
+Game = Cascadia,1,4,15,24.50
+Game = Wingspan,1,5,18,28.00
+Game = Everdell,1,4,20,36.50
+Game = Parks,1,5,12,29.99
+Game = Takenoko,2,4,12,23.50
+Game = Photosynthesis,2,4,14,27.00
+Game = Kingdomino,2,4,5,16.00
+Game = 7 Wonders Duel,2,2,15,15.00
+Game = Jaipur,2,2,10,14.25
+Game = Lost Cities,2,2,8,13.50
+Game = Hive,2,2,10,17.00
+Game = Santorini,2,4,8,21.50
+Game = Sushi Go!,2,5,4,6.00
+Game = Point Salad,2,6,5,12.75
+Game = Love Letter,2,4,5,4.00
+Game = Hanabi,2,5,6,10.50
+Game = The Crew,3,5,8,13.25
+Game = Dixit,3,6,12,25.00
+Game = Codenames Duet,2,2,10,14.50
+Game = Calico,1,4,18,28.00
+Game = Meadow,1,4,20,31.00
